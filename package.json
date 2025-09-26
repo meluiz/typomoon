@@ -1,0 +1,47 @@
+{
+  "name": "typommon",
+  "version": "0.0.0",
+  "author": {
+    "name": "meluiz",
+    "email": "me@meluiz.com",
+    "url": "https://meluiz.com"
+  },
+  "types": "./types/index.d.ts",
+  "files": [
+    "types"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://github.com/meluiz/typommon",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meluiz/typommon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/meluiz/typommon/issues"
+  },
+  "keywords": [
+    "typomoon",
+    "typomoonjs",
+    "typomoonts",
+    "typomoon.ts",
+    "typomoon.js",
+    "typomoon-ts",
+    "typomoon-js",
+    "types"
+  ],
+  "scripts": {
+    "lint": "biome lint --write",
+    "check": "biome check --write",
+    "format": "biome format --write"
+  },
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts"
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.4"
+  }
+}
