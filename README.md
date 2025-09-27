@@ -23,17 +23,9 @@ Typommon is a lightweight TypeScript library that offers a curated collection of
 ## Installation
 
 ```bash
-# npm
-npm install --save-dev typommon
-
-# yarn
-yarn add --dev typommon
-
-# pnpm
-pnpm add --save-dev typommon
-
-# bun
 bun add --dev typommon
+# or
+npm install --save-dev typommon
 ```
 
 ## Quick Start
